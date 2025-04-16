@@ -11,3 +11,5 @@ Introducing Model Context Protocol (MCP) – a cutting-edge AI middleware that a
 Whether you're a professional, a developer, or a graduate curious about AI, this workshop will show you how AI tools are getting smarter, more useful, and deeply integrated.
 
 Join us and experience the future of real-time AI tooling.
+
+🗓 Date: 24th April | 🕕 Time: 6 PM IST | 📍 Online
