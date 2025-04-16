@@ -1,3 +1,5 @@
+# Join Our Free Webinar on Introducing Model Context Protocol (MCP)
+
 Join us for an exciting free webinar session where we unveil a powerful new way to connect Large Language Models (LLMs) like ChatGPT to live data and real-world tools—without messy migrations or stale dashboards.
 
 Introducing Model Context Protocol (MCP) – a cutting-edge AI middleware that allows you to:
